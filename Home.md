@@ -1,6 +1,6 @@
 Welcome to the Determined wiki!
 
-For information on installing and using Determined, please refer to the [product documentation](https://docs.determined.ai). This wiki contains information about how to active development work on the project and how to contribute.
+For information on installing and using Determined, please refer to the [product documentation](https://docs.determined.ai). This wiki contains information about active development work on the project and how to contribute.
 
 ## Active and Planned Projects
 
