@@ -49,7 +49,7 @@ Determined: Product Roadmap
 | Misc                  | Notebook Cell Persistence                            |
 |                       |                                                      |
 |                       | * Recover Notebook contents in the face of unplanned |
-|                       | and planned cluster lifecycle events                 |
+|                       |   and planned cluster lifecycle events               |
 |                       |                                                      |
 |                       | Local build improvements                             |
 +-----------------------+------------------------------------------------------+
