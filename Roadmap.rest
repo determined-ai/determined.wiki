@@ -11,9 +11,10 @@ Determined: Product Roadmap
 |                       | Graceful Trial Termination:                          |
 |                       |                                                      |
 |                       | * Fault tolerance for persistent trial errors        |
+|                       |   - e.g., GPU Out-of-Memory (OOM) failures           |
 |                       | * Allow users to stop a subset of trials             |
 |                       | * Support Early Stopping Framework Callbacks         |
-|                       |   (e.g., tf.keras.callbacks.EarlyStopping_)          |
+|                       |   - e.g., `tf.keras.callbacks.EarlyStopping`_        |
 |                       |                                                      |
 +-----------------------+------------------------------------------------------+
 | Training              | Distributed Training Performance Enhancements        |
@@ -26,7 +27,7 @@ Determined: Product Roadmap
 |                       | Support for Multiple Optimizers, Models and Learning |
 |                       | Rate Schedulers for PyTorch                          |
 |                       |                                                      |
-|                       | PyTorch Lightning API Adapter                        |
+|                       | `PyTorch Lightning`_ API Adapter                     |
 |                       |                                                      |
 |                       | Complex Training Workflows:                          |
 |                       |                                                      |
@@ -48,14 +49,15 @@ Determined: Product Roadmap
 | Misc                  | Notebook Cell Persistence                            |
 |                       |                                                      |
 |                       | * Recover Notebook contents in the face of unplanned |
-|                       |   and planned cluster lifecycle events               |
+|                       | and planned cluster lifecycle events                 |
 |                       |                                                      |
 |                       | Local build improvements                             |
 +-----------------------+------------------------------------------------------+
 
-.. _Remove "steps" from the UX: 
-   https://docs.google.com/document/d/1jS8V8vMC4ndqjzR4eRAWq_1WGUE_6oQO7PTPlqO8Qso
 .. _Model Registry: 
    https://docs.google.com/document/d/1uBVBc0-ejg0QceXnC_6TOQsE_pC9VoIsgZnSVQ7H6Y0
 .. _tf.keras.callbacks.EarlyStopping: 
    https://www.tensorflow.org/api_docs/python/tf/keras/callbacks/EarlyStopping
+.. _Remove "steps" from the UX: 
+   https://docs.google.com/document/d/1jS8V8vMC4ndqjzR4eRAWq_1WGUE_6oQO7PTPlqO8Qso
+.. _PyTorch Lightning: https://pytorch-lightning.readthedocs.io
