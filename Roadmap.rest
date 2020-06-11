@@ -4,11 +4,7 @@ Determined: Product Roadmap
 +-----------------------+------------------------------------------------------+
 | Theme                 | Features and Capabilities                            |
 +=======================+======================================================+
-| Metadata Management   | `Remove "steps" from the UX`_                        |
-|                       |                                                      |
-|                       | * Specify "epochs" or "batches" instead              |
-|                       |                                                      |
-|                       | `Model Registry`_                                    |
+| Metadata Management   | `Model Registry`_                                    |
 +-----------------------+------------------------------------------------------+
 | Hyperparameter Search | HP Search Performance Enhancements & Benchmarks      |
 |                       |                                                      |
@@ -23,6 +19,10 @@ Determined: Product Roadmap
 | Training              | Distributed Training Performance Enhancements        |
 |                       | & Benchmarks                                         |
 |                       |                                                      |
+|                       | `Remove "steps" from the UX`_                        |
+|                       |                                                      |
+|                       | * Specify "epochs" or "batches" instead              |
+|                       |                                                      |
 |                       | Support for Multiple Optimizers, Models and Learning |
 |                       | Rate Schedulers for PyTorch                          |
 |                       |                                                      |
@@ -30,8 +30,9 @@ Determined: Product Roadmap
 |                       |                                                      |
 |                       | Complex Training Workflows:                          |
 |                       |                                                      |
-|                       | * Support for Weight-Sharing for NAS                 |
-|                       | * Support for GANs                                   |
+|                       | * Support for Weight-Sharing for Neural Architecture |
+|                       |   Search (NAS)                                       |
+|                       | * Support for Generative Adversarial Networks (GANs) |
 |                       | * Support for Reinforcement Learning                 |
 |                       |                                                      |
 |                       | Test Set Metrics                                     |
@@ -44,10 +45,12 @@ Determined: Product Roadmap
 |                       | * Declarative, Documented, Interactive               |
 |                       |                                                      |
 +-----------------------+------------------------------------------------------+
-| Misc                  | Notebook Cell Persistence:                           |
+| Misc                  | Notebook Cell Persistence                            |
 |                       |                                                      |
 |                       | * Recover Notebook contents in the face of unplanned |
 |                       |   and planned cluster lifecycle events               |
+|                       |                                                      |
+|                       | Local build improvements                             |
 +-----------------------+------------------------------------------------------+
 
 .. _Remove "steps" from the UX: 
