@@ -1,6 +1,3 @@
-Current Project Roadmap
-=======================
-
 # Metadata Management
 
 * [Model Registry](https://docs.google.com/document/d/1uBVBc0-ejg0QceXnC_6TOQsE_pC9VoIsgZnSVQ7H6Y0)
