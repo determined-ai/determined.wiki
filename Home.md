@@ -4,7 +4,7 @@ For information on installing and using Determined, please see the [product docu
 
 ## Active Projects
 
-* [Product Roadmap](https://github.com/determined-ai/determined/wiki/Roadmap)
+* [Product Roadmap](https://github.com/determined-ai/determined/wiki/Project-Roadmap)
 
 ## Code Conventions and Style Guides
 
