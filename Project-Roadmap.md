@@ -10,12 +10,6 @@
 
 # Hyperparameter Search
 
-## Graceful Trial Termination (Shipped in 0.12.7)
-
-* Fault tolerance for persistent trial errors (e.g., GPU OOM errors)
-* Allow users to stop a subset of trials
-* Support Early Stopping Framework Callbacks (e.g., [tf.keras.callbacks.EarlyStopping](https://www.tensorflow.org/api_docs/python/tf/keras/callbacks/EarlyStopping))
-
 ## HP Search Performance Enhancements
 
 * Asynchronous Successive Halving (Ships in 0.12.13)
