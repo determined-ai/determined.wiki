@@ -1,7 +1,9 @@
 # Metadata Management
 
 * [Model Registry](https://docs.google.com/document/d/1uBVBc0-ejg0QceXnC_6TOQsE_pC9VoIsgZnSVQ7H6Y0) (Ships in 0.12.13)
-* Distributed Metrics Computation (Test Set Metrics, Batch Scoring)
+* Distributed Metrics Computation
+  * Test Set Metrics
+  * Batch Scoring
 * Profiling for Distributed Training
 * Notebook Cell Persistence
 * “Projects”
@@ -12,7 +14,7 @@
 
 ## HP Search Performance Enhancements
 
-* Asynchronous Successive Halving (Ships in 0.12.13)
+* [Asynchronous Successive Halving](https://arxiv.org/abs/1810.05934) (Ships in 0.12.13)
 
 ## HP Visualization and UX Enhancements
 
@@ -22,11 +24,11 @@
 ## Neural Architecture Search (NAS)
 
 * Weight-Sharing for NAS
-* Resource-constrained NAS
+* Resource-Constrained NAS
 
 # Model Training
 
-* Native API Improvements
+* [Native API](https://docs.determined.ai/latest/topic-guides/model-definitions/native-api.html) Improvements
 * Trial Logs Improvements
 * Distributed Training Improvements
 
@@ -37,7 +39,7 @@
 
 ## Remove Steps From User Interface (Ships in 0.12.14/0.13.0)
 
-* Rather than using "steps" (which new users to Determined are frequently confused by), user interfaces will instead use batches or epochs ([design doc](https://docs.google.com/document/d/1jS8V8vMC4ndqjzR4eRAWq_1WGUE_6oQO7PTPlqO8Qso))
+* Rather than using "steps" (which new users to Determined are frequently confused by), user interfaces will instead use records, batches or epochs ([design doc](https://docs.google.com/document/d/1jS8V8vMC4ndqjzR4eRAWq_1WGUE_6oQO7PTPlqO8Qso))
 
 ## PyTorch Lightning API Support
 
