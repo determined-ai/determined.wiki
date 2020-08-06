@@ -1,43 +1,82 @@
 # Metadata Management
 
-* [Model Registry](https://docs.google.com/document/d/1uBVBc0-ejg0QceXnC_6TOQsE_pC9VoIsgZnSVQ7H6Y0)
+* [Model Registry](https://docs.google.com/document/d/1uBVBc0-ejg0QceXnC_6TOQsE_pC9VoIsgZnSVQ7H6Y0) (Ships in 0.12.13)
+* Distributed Metrics Computation (Test Set Metrics, Batch Scoring)
+* Profiling for Distributed Training
+* Notebook Cell Persistence
+* “Projects”
+  * Group together Experiments, TensorBoards, Notebooks, Commands & Shells
+* Source Control (e.g., git) integration
 
 # Hyperparameter Search
 
-## HP Performance Enhancements
-
-## Graceful Trial Termination
+## Graceful Trial Termination (Shipped in 0.12.7)
 
 * Fault tolerance for persistent trial errors (e.g., GPU OOM errors)
 * Allow users to stop a subset of trials
 * Support Early Stopping Framework Callbacks (e.g., [tf.keras.callbacks.EarlyStopping](https://www.tensorflow.org/api_docs/python/tf/keras/callbacks/EarlyStopping))
 
+## HP Search Performance Enhancements
+
+* Asynchronous Successive Halving (Ships in 0.12.13)
+
+## HP Visualization and UX Enhancements
+
+* Advanced Visualization Tools
+* Nested Hyperparameters
+
+## Neural Architecture Search (NAS)
+
+* Weight-Sharing for NAS
+* Resource-constrained NAS
+
 # Model Training
 
-## Distributed Training Performance
+* Native API Improvements
+* Trial Logs Improvements
+* Distributed Training Improvements
 
-## Remove Steps From User Interface
+## Support for Complex PyTorch Models and Workflows (Ships in 0.12.13)
+
+* Multiple models, optimizers, and learning rate schedulers
+  * Implement [GANs](https://github.com/determined-ai/determined/tree/master/examples/official/trial/mnist_gan_pytorch) today, Reinforcement Learning & Neural Architecture Search, soon.
+
+## Remove Steps From User Interface (Ships in 0.12.14/0.13.0)
 
 * Rather than using "steps" (which new users to Determined are frequently confused by), user interfaces will instead use batches or epochs ([design doc](https://docs.google.com/document/d/1jS8V8vMC4ndqjzR4eRAWq_1WGUE_6oQO7PTPlqO8Qso))
 
-## Support for Complex PyTorch Models
-
-* Multiple optimizers, models, and learning rate schedulers
-
 ## PyTorch Lightning API Support
-
-## Support for Complex Training Workflows
-
-* GANs, RL, Weight-Sharing NAS
-
-## Support for Computing Test Set Metrics
 
 # Resource Management
 
-## Support for Kubernetes
+* Support for Kubernetes
+* Heterogeneous Instance Types for Dynamic Agents
+  * Resource Pools comprised of different instance types to optimize price-performance
+  * Support for Spot Instances on AWS
+* Priority Scheduling with Preemption
+* Training Accelerator Diversity (e.g., TPU)
+* Dynamic Agents on Azure
 
-# Misc
+# System Integrations
 
-## Public REST API
+* REST API
+  * Declarative, Documented, Interactive
+  * Swagger API Spec & UI
+* gRPC API
+  * Go & Python bindings and SDKs
+  * CLI rewrite in Go
+* Workflow Engines (DAG Schedulers)
+  * e.g., Apache Airflow, Argo Workflows
+* 3rd Party Model Serving
+  * e.g., Seldon, Algorithmia
+* 3rd Party Data Management
+  * e.g., Pachyderm, DVC
 
-## Improved Notebook Fault Tolerance
+# System Administration
+
+* Observability
+  * System Logs
+  * System Metrics
+  * System Alerts
+* Cluster & Accelerator Utilization (i.e., not just Allocation)
+* Live-update of Master configuration
