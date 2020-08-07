@@ -1,11 +1,11 @@
 # Metadata Management
 
-* [Model Registry](https://docs.google.com/document/d/1uBVBc0-ejg0QceXnC_6TOQsE_pC9VoIsgZnSVQ7H6Y0) (Ships in 0.12.13)
+* [Model Registry](https://docs.google.com/document/d/1uBVBc0-ejg0QceXnC_6TOQsE_pC9VoIsgZnSVQ7H6Y0) (Shipped in [0.12.13](https://docs.determined.ai/0.12.13/release-notes.html))
+* Notebook Cell Persistence
 * Distributed Metrics Computation
   * Test Set Metrics
   * Batch Scoring
 * Profiling for Distributed Training
-* Notebook Cell Persistence
 * “Projects”
   * Group together Experiments, TensorBoards, Notebooks, Commands & Shells
 * Source Control (e.g., git) integration
@@ -14,7 +14,7 @@
 
 ## HP Search Performance Enhancements
 
-* [Asynchronous Successive Halving](https://arxiv.org/abs/1810.05934) (Ships in 0.12.13)
+* New `searcher` method: `adaptive_asha` - A State of the Art Implementation of [Asynchronous Successive Halving (ASHA)](https://arxiv.org/abs/1810.05934) (Shipped in [0.12.13](https://docs.determined.ai/0.12.13/release-notes.html))
 
 ## HP Visualization and UX Enhancements
 
@@ -32,10 +32,10 @@
 * Trial Logs Improvements
 * Distributed Training Improvements
 
-## Support for Complex PyTorch Models and Workflows (Ships in 0.12.13)
+## Support for Complex PyTorch Models and Workflows (Shipped in [0.12.13](https://docs.determined.ai/0.12.13/release-notes.html))
 
 * Multiple models, optimizers, and learning rate schedulers
-  * Implement [GANs](https://github.com/determined-ai/determined/tree/master/examples/official/trial/mnist_gan_pytorch) today, Reinforcement Learning & Neural Architecture Search, soon.
+  * Implement [GANs](https://github.com/determined-ai/determined/tree/master/examples/official/trial/mnist_gan_pytorch) today; Reinforcement Learning & Neural Architecture Search, soon.
 
 ## Remove Steps From User Interface (Ships in 0.12.14/0.13.0)
 
